@@ -6,7 +6,7 @@
 - **ERP ID:** RU-25-11440
 - **Course:** B.Tech in Computer Science and Engineering
 - **Subject:** Database Management System (DBMS)
-- **Database Platform:** PostgreSQL 17
+- **Database Platform:** MySQL 8.0 & PostgreSQL 18
 
 ## About the Repository
 
@@ -70,7 +70,7 @@ DBMS-Practical-Sohom-Sarkar-RU-25-11440/
 ```
 
 ## Software Requirements
-
+- MySQL
 - PostgreSQL 17
 - pgAdmin 4
 - Visual Studio Code (optional)
